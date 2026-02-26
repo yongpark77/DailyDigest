@@ -1,0 +1,15 @@
+# Credentials
+.notion_credentials
+
+# Generated output
+digests/
+logs/
+
+# macOS
+.DS_Store
+
+# Playwright MCP cache
+.playwright-mcp/
+
+# Claude local settings
+.claude/
